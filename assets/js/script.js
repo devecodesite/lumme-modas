@@ -8,7 +8,7 @@ const CONFIG={
  },
  cloudinary:{cloudName:"ddojjqwky",uploadPreset:"moda_intima"},
  whatsapp:"5582996429077",
- loja:"Hanna moda íntima"
+ loja:"Lumme moda íntima"
 };
 
 /* ============================================================= */
